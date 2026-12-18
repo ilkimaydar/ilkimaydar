@@ -16,7 +16,7 @@ I am a Ph.D. student in Computer Science and Engineering at the University of th
 **Background**:
 - M.S. in Data Science, Monroe University
 - B.S. in Electronics and Communication Engineering, Yildiz Technical University, Istanbul
-- Data engineer on SQL Server pipelines
+- Data engineer
 
 ## Skills:
 
