@@ -66,5 +66,5 @@ I am a Ph.D. student in Computer Science and Engineering at the University of th
 <a href="https://huggingface.co/ilkimaydar"><img src="https://img.shields.io/badge/hugging%20face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=ilkimaydar&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="GitHub stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilkimaydar&layout=compact&theme=buefy&hide_border=true" alt="Top languages" /></a> |
+| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=ilkimaydar&show_icons=true&theme=buefy&hide_border=true" alt="GitHub stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilkimaydar&layout=compact&theme=buefy&hide_border=true" alt="Top languages" /></a> |
 | ------------- | ------------- |
