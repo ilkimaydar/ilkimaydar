@@ -19,6 +19,7 @@ I build small machine learning models for perception and test whether their resu
 | [Hyperspectral imaging](https://ilkimaydar.github.io/research.html#hyperspectral) | Compact transformers that classify each pixel from its spectrum and its neighborhood |
 | [Security of camera perception](https://ilkimaydar.github.io/research.html#camera) | Light-based attacks on autonomous vehicles, and how to tell them from glare and reflections |
 | [Security of connected and industrial systems](https://ilkimaydar.github.io/research.html#systems) | Drone communication, industrial advisories, power grid data and intelligent transportation |
+| [Data indexing and retrieval](https://ilkimaydar.github.io/research.html#data) | Search over regions, histories and facts that change with time, including the memory of language agents |
 | [Rare disease ranking](https://ilkimaydar.github.io/research.html#rare-disease) | Candidate diseases and genes from phenotype terms, with a stated confidence |
 
 ## Featured work
