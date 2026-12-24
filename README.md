@@ -84,4 +84,4 @@ On-site customer work, requirements from stakeholders, solution design, producti
 
 ## Background
 
-M.S. in Data Science, Monroe University. B.S. in Electronics and Communication Engineering, Yildiz Technical University, Istanbul. Earlier work as a data engineer. Full [CV](https://ilkimaydar.github.io/cv.html).
+Ph.D. student in Computer Science and Engineering, University of the District of Columbia. Current research assistant, and graduate teaching assistant during the Ph.D. M.S. in Data Science, Monroe University. B.S. in Electronics and Communication Engineering, YTU. Earlier work as a data engineer. Full [CV](https://ilkimaydar.github.io/cv.html).
